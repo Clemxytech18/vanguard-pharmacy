@@ -1,0 +1,418 @@
+.promotions-page {
+    padding-bottom: 4rem;
+}
+
+.promo-hero {
+    background-color: var(--accent-light);
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.promo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: white;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    color: var(--secondary-green);
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.5rem;
+}
+
+.promo-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+}
+
+.seasonal-banner {
+    background: linear-gradient(135deg, var(--secondary-green), #059669);
+    border-radius: 1.5rem;
+    padding: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--shadow-xl);
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 4rem;
+    margin-top: 2rem;
+}
+
+.seasonal-banner-bg-icon {
+    position: absolute;
+    right: -5rem;
+    top: -5rem;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.seasonal-banner-content {
+    position: relative;
+    z-index: 10;
+    max-width: 600px;
+}
+
+.limited-time-badge {
+    background: white;
+    color: var(--secondary-green);
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 0.25rem 1rem;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.seasonal-banner-content h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: white;
+    line-height: 1.2;
+}
+
+.seasonal-banner-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+.shop-deals-btn {
+    background: white;
+    color: var(--secondary-green);
+    font-weight: 700;
+    padding: 1rem 2rem;
+    border-radius: var(--radius-full);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.shop-deals-btn:hover {
+    background: var(--bg-color);
+    color: var(--primary-blue);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.deals-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.deals-tab-btn {
+    background: white;
+    color: var(--text-muted);
+    border: 2px solid transparent;
+    padding: 0.5rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.deals-tab-btn:hover {
+    border-color: var(--border-color);
+    color: var(--primary-blue);
+}
+
+.deals-tab-btn.active {
+    background: var(--primary-blue);
+    color: white;
+    border-color: var(--primary-blue);
+}
+
+.deals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.promo-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.promo-card:hover {
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-5px);
+}
+
+.promo-img-wrapper {
+    position: relative;
+    height: 240px;
+    background: var(--accent-light);
+    overflow: hidden;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: #ef4444;
+    /* red */
+    color: white;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+}
+
+.promo-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.promo-card:hover .promo-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.promo-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.promo-cat {
+    color: var(--secondary-green);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.promo-info h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+    height: 2.8em;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.promo-info h3 a {
+    transition: color 0.2s;
+}
+
+.promo-info h3 a:hover {
+    color: var(--primary-blue);
+}
+
+.price-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+    margin-top: auto;
+}
+
+.original-price {
+    color: var(--text-muted);
+    text-decoration: line-through;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.sale-price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+}
+
+.add-kart-btn {
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    font-size: 1.1rem;
+}
+
+.loyalty-section {
+    background-color: var(--bg-color);
+    padding: 5rem 0;
+}
+
+.loyalty-card {
+    background: white;
+    border-radius: 2rem;
+    padding: 4rem;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    position: relative;
+    overflow: hidden;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.loyalty-bg-circle {
+    position: absolute;
+    left: -6rem;
+    bottom: -6rem;
+    background: var(--accent-light);
+    width: 16rem;
+    height: 16rem;
+    border-radius: 50%;
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.loyalty-bg-icon {
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+    color: var(--primary-blue);
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.loyalty-icon-box {
+    background: var(--primary-blue);
+    padding: 2rem;
+    border-radius: 2rem;
+    box-shadow: var(--shadow-xl);
+    transform: rotate(-6deg);
+    z-index: 10;
+    flex-shrink: 0;
+}
+
+.loyalty-content {
+    z-index: 10;
+    flex-grow: 1;
+}
+
+.loyalty-content h2 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.loyalty-content p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.loyalty-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: var(--accent-light);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(10, 92, 153, 0.1);
+}
+
+.benefit-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.bg-primary-blue {
+    background-color: var(--primary-blue);
+}
+
+.bg-secondary-green {
+    background-color: var(--secondary-green);
+}
+
+.text-primary-blue {
+    color: var(--primary-blue);
+}
+
+.text-secondary-green {
+    color: var(--secondary-green);
+}
+
+.btn-join-loyalty {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-join-loyalty:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 1024px) {
+    .deals-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .promo-hero h1 {
+        font-size: 2rem;
+    }
+
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .loyalty-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .loyalty-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-item {
+        justify-content: center;
+    }
+
+    .loyalty-icon-box {
+        transform: rotate(0);
+    }
+}
